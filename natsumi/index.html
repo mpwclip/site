@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tes clips | MPW Clips</title>
+<meta name="description" content="Les clips montés par MPW Clips à partir des lives de Natsumi.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="MPW Clips | Agence de clipping pour streamers gaming">
+<meta property="og:description" content="Tes lives, clippés et postés tous les jours. Tu streames, on s'occupe du reste.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="/site.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="/" class="brand">MPW<span>Clips</span></a>
+    <div class="nav-right">
+      <a href="#contact" class="btn btn-primary btn-small nav-cta-mobile">Essai gratuit</a>
+      <button type="button" class="menu-btn" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+    </div>
+    <nav class="nav-links" id="menu">
+      <a href="/#methode">Méthode</a>
+      <a href="/portfolio/" aria-current="page">Portfolio</a>
+      <a href="/suivi/">Suivi</a>
+      <a href="/#offre">Offre</a>
+      <a href="/#faq">FAQ</a>
+      <a href="#contact" class="btn btn-primary btn-small">Essai gratuit</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="p-hero">
+    <div class="wrap">
+      <div class="eyebrow">Pour Natsumi</div>
+      <h1>Tes 2 clips <em>sont prêts</em>.</h1>
+      <p>Deux moments de tes lives sur Aion 2, montés en vertical pour TikTok, YouTube Shorts et Instagram Reels. C'est notre base de travail : dis-nous ce que tu veux en plus (animations, memes, sons, musique).</p>
+      <a href="#contact" class="btn btn-primary">Nous faire un retour</a>
+    </div>
+  </section>
+
+  <section id="clips" style="padding-top: 40px;">
+    <div class="wrap">
+      <div class="p-grid">
+        <figure class="p-item"><div class="frame"><video src="/natsumi/natsumi-brawler.mp4" poster="/natsumi/natsumi-brawler.jpg" controls playsinline preload="none"></video></div><figcaption><b>Le Brawler</b><small>Aion 2 · 15 s</small></figcaption></figure>
+        <figure class="p-item"><div class="frame"><video src="/natsumi/natsumi-boss.mp4" poster="/natsumi/natsumi-boss.jpg" controls playsinline preload="none"></video></div><figcaption><b>Le boss</b><small>Aion 2 · 22 s</small></figcaption></figure>
+      </div>
+      <p class="p-note">Page privée, visible seulement avec ce lien.</p>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="eyebrow">Comment ça se passe</div>
+      <h2>Tu streames, on fait le reste</h2>
+      <div class="p-steps">
+        <div><b><i>1</i>On regarde tes lives</b><span>On repère les moments qui accrochent en trois secondes : clutchs, fails, fous rires, rages.</span></div>
+        <div><b><i>2</i>On monte</b><span>Format vertical, ton visage toujours à l'écran, titre, musique et effets sonores placés à la seconde.</span></div>
+        <div><b><i>3</i>Tu valides, on poste</b><span>Tu reçois les clips prêts à publier. Rien ne sort sans ton accord.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="final">
+        <div class="eyebrow">Ton avis</div>
+        <h2>Qu'est-ce que tu en penses ?</h2>
+        <p class="lead">Réponds-nous par mail : ce qui te plaît, ce que tu changerais, ce que tu veux en plus.</p>
+        <div class="cta-row">
+          <a href="mailto:contact@mpwclip.com?subject=Mes%20clips%20Natsumi" class="btn btn-primary">contact@mpwclip.com</a>
+          <a href="/" class="btn btn-ghost">Voir l'offre complète</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="y">2026</span> MPW Clips</span>
+    <span>Agence de clipping pour streamers gaming</span>
+  </div>
+</footer>
+
+<script>
+  // Un seul clip joue à la fois.
+  document.addEventListener('play', function (e) {
+    document.querySelectorAll('video').forEach(function (v) { if (v !== e.target) v.pause(); });
+  }, true);
+</script>
+<script src="/site.js"></script>
+</body>
+</html>
